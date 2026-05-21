@@ -1,0 +1,7 @@
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionServer2\bin\Debug\CompressionServer2.exe.config
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionServer2\bin\Debug\CompressionServer2.exe
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionServer2\bin\Debug\CompressionServer2.pdb
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionServer2\obj\Debug\CompressionServer2.csproj.AssemblyReference.cache
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionServer2\obj\Debug\CompressionServer2.csproj.CoreCompileInputs.cache
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionServer2\obj\Debug\CompressionServer2.exe
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionServer2\obj\Debug\CompressionServer2.pdb

@@ -1,0 +1,10 @@
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionClient\bin\Debug\CompressionClient.exe.config
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionClient\bin\Debug\CompressionClient.exe
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionClient\bin\Debug\CompressionClient.pdb
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionClient\obj\Debug\CompressionClient.csproj.AssemblyReference.cache
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionClient\obj\Debug\CompressionClient.Form1.resources
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionClient\obj\Debug\CompressionClient.Properties.Resources.resources
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionClient\obj\Debug\CompressionClient.csproj.GenerateResource.cache
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionClient\obj\Debug\CompressionClient.csproj.CoreCompileInputs.cache
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionClient\obj\Debug\CompressionClient.exe
+C:\Users\Electronica Care\source\repos\CompressionServer2\CompressionClient\obj\Debug\CompressionClient.pdb
